@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Gyanendra Singh · Academic portfolio</title>
+  <!-- Bootstrap 5 + icons + primary theme (clean modern) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- custom subtle overrides for modern academic feel -->
+  <style>
+    body {
+      background-color: #f5f7fa;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      color: #1e2b37;
+    }
+    h1, h2, h3, .section-title {
+      color: #1e3c72;        /* deep navy – primary */
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .section-title {
+      border-bottom: 3px solid #ffb74d;   /* warm amber accent */
+      padding-bottom: 0.6rem;
+      margin-bottom: 1.8rem;
+      display: inline-block;
+    }
+    a {
+      color: #2a6f97;         /* calm teal-blue */
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    a:hover {
+      color: #1e3c72;
+      text-decoration: underline;
+    }
+    .card-custom {
+      background: white;
+      border-radius: 1.2rem;
+      border: none;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.04), 0 0 1px rgba(0,0,0,0.05);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .badge-accent {
+      background-color: #ffeed9;
+      color: #1e3c72;
+      font-weight: 500;
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+    }
+    .table thead th {
+      background-color: #e9edf2;
+      color: #1e3c72;
+      font-weight: 600;
+      border-bottom: 2px solid #ffb74d;
+    }
+    .list-group-item {
+      border: none;
+      border-bottom: 1px solid #e9ecef;
+      background: transparent;
+      padding: 1rem 0;
+    }
+    .list-group-item:last-child {
+      border-bottom: none;
+    }
+    .pub-meta {
+      font-size: 0.9rem;
+      color: #4a5c6b;
+    }
+    .btn-outline-accent {
+      border: 1px solid #1e3c72;
+      color: #1e3c72;
+      border-radius: 30px;
+      padding: 0.2rem 1rem;
+      font-size: 0.8rem;
+      transition: 0.15s;
+    }
+    .btn-outline-accent:hover {
+      background-color: #1e3c72;
+      color: white;
+    }
+    footer {
+      background: white;
+      border-top: 1px solid #dee2e6;
+      color: #5e6f7d;
+    }
+    /* responsive tweaks */
+    @media (max-width: 576px) {
+      .card-custom { padding: 1.5rem 1.2rem; }
+      .table { font-size: 0.9rem; }
+    }
+    .hero-name {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #1e3c72;
+      line-height: 1.2;
+    }
+    .hero-sub {
+      font-size: 1.2rem;
+      color: #2a6f97;
+      background: #eef4f8;
+      display: inline-block;
+      padding: 0.4rem 1.8rem;
+      border-radius: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- main container -->
+<div class="container py-4 py-lg-5">
+
+  <!-- header / hero -->
+  <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-md-between mb-4 pb-2">
+    <div>
+      <h1 class="hero-name">Gyanendra Singh</h1>
+      <div class="hero-sub mt-2 mt-md-0">
+        <i class="bi bi-mortarboard-fill me-2"></i>Assistant Professor, IUCTE · BHU
+      </div>
+    </div>
+    <div class="mt-3 mt-md-0">
+      <span class="badge-accent"><i class="bi bi-geo-alt-fill me-1"></i>Varanasi, India</span>
+      <span class="badge-accent ms-2"><i class="bi bi-calendar-check"></i> since Dec 2022</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ME ========== -->
+  <section id="about">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-person-badge me-2" style="color:#ffb74d;"></i> About me</h2>
+      <p class="lead fs-5" style="line-height: 1.6;">Dr. Gyanendra Singh has been serving as an Assistant Professor at the Inter-University Centre for Teacher Education (IUCTE), Banaras Hindu University (BHU), Varanasi, since December 2022. Previously, he was Assistant Professor in Electrical and Instrumentation Engineering at Thapar Institute of Engineering & Technology, Patiala (2021-2022). He has extensive international post‑doctoral experience at Tel Aviv University, Israel (2016–2021) and the University of Fukui, Japan (2015–2016). He earned his Ph.D. and M.Tech from the Indian Institute of Technology (IIT) Delhi, specializing in optical interferometric studies of flexible electronics substrates and OLED efficiency improvement.</p>
+      <p class="mt-3 mb-0"><i class="bi bi-envelope-fill me-2" style="color:#1e3c72;"></i> <a href="mailto:gsingh@iucte.ac.in">gsingh@iucte.ac.in</a> &nbsp;&nbsp; <i class="bi bi-mortarboard"></i> <a href="#" target="_blank">Google Scholar</a> &nbsp;&nbsp; <i class="bi bi-linkedin"></i> <a href="#">LinkedIn</a></p>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-book-fill me-2" style="color:#ffb74d;"></i> Education</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle">
+          <thead>
+            <tr><th>University</th><th>Degree</th><th>Year</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>I.I.T. Delhi</td><td>Ph.D.</td><td>2015</td></tr>
+            <tr><td>I.I.T. Delhi</td><td>Master of Technology</td><td>2009</td></tr>
+            <tr><td>University of Delhi, New Delhi</td><td>Master of Physics</td><td>2006</td></tr>
+            <tr><td>University of Delhi, New Delhi</td><td>Bachelor of Sciences (Physics Hons)</td><td>2004</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WORK EXPERIENCE ========== -->
+  <section id="experience">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-briefcase-fill me-2" style="color:#ffb74d;"></i> Work experience</h2>
+      <div class="table-responsive">
+        <table class="table table-hover">
+          <thead>
+            <tr><th>Duration</th><th>Position</th><th>Organization</th><th>Nature</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2021–2022</td><td>Assistant Professor</td><td>Thapar Institute (Permanent)</td><td>Permanent</td></tr>
+            <tr><td>Feb–Jun 2021</td><td>Assistant Professor</td><td>Thapar Institute (Contract)</td><td>Contractual</td></tr>
+            <tr><td>2018–2021</td><td>Post-Doctoral Fellow</td><td>Tel Aviv University, Israel</td><td>Project</td></tr>
+            <tr><td>2016–2018</td><td>Post-Doctoral Fellow</td><td>Tel Aviv University, Israel</td><td>Project</td></tr>
+            <tr><td>2015–2016</td><td>Post-Doctoral Fellow</td><td>University of Fukui, Japan</td><td>NEDO Project</td></tr>
+            <tr><td>Jan–May 2015</td><td>Assistant Professor</td><td>Keshav Mahavidyalaya, DU</td><td>Ad hoc</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- two column layout for interests + projects (optional) but keep separate for clarity -->
+  <!-- ========== RESEARCH INTERESTS ========== -->
+  <section id="interests">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-puzzle-fill me-2" style="color:#ffb74d;"></i> Research interests</h2>
+      <div class="d-flex flex-wrap gap-2 mt-2">
+        <span class="badge-accent">Innovative Pedagogy</span>
+        <span class="badge-accent">Assessment & Skill Development</span>
+        <span class="badge-accent">Indian Knowledge System</span>
+        <span class="badge-accent">Interferometry</span>
+        <span class="badge-accent">Holography</span>
+        <span class="badge-accent">Applied Optics</span>
+        <span class="badge-accent">Microscopy</span>
+        <span class="badge-accent">Biomedical Imaging</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEARCH PROJECTS ========== -->
+  <section id="projects">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-diagram-3-fill me-2" style="color:#ffb74d;"></i> Research projects & consultancies</h2>
+      <div class="table-responsive">
+        <table class="table table-hover">
+          <thead>
+            <tr><th>Title</th><th>Funding agency</th><th>Amount (INR)</th><th>Duration</th><th>Role</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Intelligent 3D Microscope for biological cells classification (CRG/2021/006488)</td><td>SERB</td><td>45,73,591</td><td>3 years</td><td>Co-PI</td></tr>
+            <tr><td>Smart implants for monitoring bone fracture healing (SUR/2022/001273)</td><td>SERB</td><td>25,70,820</td><td>2 years</td><td>Co-PI</td></tr>
+            <tr><td>DTFQPM: Deep Thinking Fluorescence Quantitative Phase Microscopy (SRG/2022/001576) <span class="text-muted">(surrendered)</span></td><td>SERB</td><td>32,10,277</td><td>3 years</td><td>PI</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SELECTED PUBLICATIONS ========== (long list, but well formatted) -->
+  <section id="publications">
+    <div class="card-custom">
+      <h2 class="section-title"><i class="bi bi-file-text-fill me-2" style="color:#ffb74d;"></i> Selected publications</h2>
+      <p class="text-muted mb-3"><i class="bi bi-info-circle"></i> Journal articles, conference proceedings & book chapters. DOIs linked where available.</p>
+
+      <!-- we'll use a list-group with each item having a compact style -->
+      <div class="list-group" style="max-height: 600px; overflow-y: auto; padding-right: 8px;">
+        <!-- 1 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Development of 3D Intelligent Quantitative Phase Microscope for Sickle Cells Screening</div>
+          <div class="pub-meta">Sautami Basu, <strong>Gyanendra Singh</strong>, Ravinder Agarwal, Vishal Srivastava. <em>Journal of Biophotonics</em> (2024) e202400512. <a href="https://doi.org/10.1002/jbio.202400512" target="_blank">DOI:10.1002/jbio.202400512</a> <span class="badge bg-light text-dark">IF 3.21</span></div>
+        </div>
+        <!-- 2 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">3D printing for spine pathologies: a state-of-the-art review</div>
+          <div class="pub-meta">Shrutika Sharma, Sanchita Pahuja, Vishal Gupta, <strong>Gyanendra Singh</strong>, Jaskaran Singh. <em>Biomedical Engineering Letters</em> 13(4):579-589 (2023). <a href="https://doi.org/10.1007/s13534-023-00302-x" target="_blank">DOI:10.1007/s13534-023-00302-x</a> <span class="badge bg-light text-dark">IF 3.20</span></div>
+        </div>
+        <!-- 3 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Single shot polarimetric characterization of the polymer based flexible polyethylene terephthalate substrate</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>. <em>Polymer Engineering & Science</em> 62(11):3746-3758 (2022). <a href="https://doi.org/10.1002/pen.26141" target="_blank">DOI:10.1002/pen.26141</a> <span class="badge bg-light text-dark">IF 2.573</span></div>
+        </div>
+        <!-- 4 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Simultaneous off-axis multiplexed holography and conventional on-axis fluorescence microscopy of biological cells</div>
+          <div class="pub-meta">Yoav N. Nygate, <strong>Gyanendra Singh</strong>, Itay Barnea, Natan T. Shaked. <em>Optics Letters</em> 43(11):2587-2590 (2018). <a href="https://doi.org/10.1364/OL.43.002587" target="_blank">DOI:10.1364/OL.43.002587</a> <span class="badge bg-light text-dark">IF 4.39</span></div>
+        </div>
+        <!-- 5 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Integral refractive index imaging of flowing cell nuclei using quantitative phase microscopy combined with fluorescence microscopy</div>
+          <div class="pub-meta">Gili Dardikman, Yoav N. Nygate, Itay Barnea, Nir A. Turko, <strong>Gyanendra Singh</strong>, B. Javidi, Natan T. Shaked. <em>Biomedical Optics Express</em> 9(3):1177-1189 (2018). <a href="https://doi.org/10.1364/BOE.9.001177" target="_blank">DOI:10.1364/BOE.9.001177</a> <span class="badge bg-light text-dark">IF 4.23</span></div>
+        </div>
+        <!-- 6 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Four-dimensional phase unwrapping of dynamic objects in digital holography</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Gili Dardikman, Natan T. Shaked. <em>Optics Express</em> 26(4):3772-3778 (2018). <a href="https://doi.org/10.1364/OE.26.003772" target="_blank">DOI:10.1364/OE.26.003772</a> <span class="badge bg-light text-dark">IF 3.95</span></div>
+        </div>
+        <!-- 7 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Quantitative phase imaging of biological cells using spatially low and temporally high coherent light source</div>
+          <div class="pub-meta">Azeem Ahmad, Vishesh Dubey, <strong>Gyanendra Singh</strong>, Veena Singh, Dalip Singh Mehta. <em>Optics Letters</em> 41(7):1554-1557 (2016). <a href="http://dx.doi.org/10.1364/OL.41.001554" target="_blank">DOI:10.1364/OL.41.001554</a></div>
+        </div>
+        <!-- 8 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Multi-spectral quantitative phase imaging of human red blood cells using inexpensive narrow band multi-color LEDs</div>
+          <div class="pub-meta">Vishesh Dubey, <strong>Gyanendra Singh</strong>, Veena Singh, Azeem Ahmad, Dalip Singh Mehta. <em>Applied Optics</em> 55(10):2521-2525 (2016). <a href="http://dx.doi.org/10.1364/AO.55.002521" target="_blank">DOI:10.1364/AO.55.002521</a></div>
+        </div>
+        <!-- 9 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Residual and Induced Birefringence Measurement of ITO Coated PET Substrate by Interferometric Method</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>IEEE/OSA Journal of Display Technology</em> 11:1035-1041 (2015). <a href="http://dx.doi.org/10.1109/JDT.2015.2420192" target="_blank">DOI:10.1109/JDT.2015.2420192</a></div>
+        </div>
+        <!-- 10 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Dual Wavelength Interferometric Study of Induced Birefringence of Flexible Substrate Due to External Stress</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Azeem Ahmad, Vishesh Dubey, Dalip Singh Mehta. <em>Journal of Japan Society for Experimental Mechanics</em> 15(s75-80) 2015.</div>
+        </div>
+        <!-- 11 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Effect of bending on the spectrum of backlight light transmitted through flexible ITO/PET substrate</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>IEEE/OSA Journal of Display Technology</em> 10:666-671 (2014). <a href="http://dx.doi.org/10.1109/JDT.2014.2312941" target="_blank">DOI:10.1109/JDT.2014.2312941</a></div>
+        </div>
+        <!-- 12 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">White light generation using remote phosphor-coated diffusing surface excited by the high brightness inorganic blue light-emitting diode</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>Journal of Information Display</em> 15:91-98 (2014). <a href="http://dx.doi.org/10.1080/15980316.2014.903211" target="_blank">DOI:10.1080/15980316.2014.903211</a></div>
+        </div>
+        <!-- 13 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">White Organic Light Emitting Diodes Based on Single Emissive Layer Using Electro-phosphorescent Dopants in Fluorescent host</div>
+          <div class="pub-meta">K. Saxena, <strong>Gyanendra Singh</strong>, B. Thallapaka, D. S. Mehta. <em>Journal of Information Display</em> 15:119-126 (2014). <a href="http://dx.doi.org/10.1080/15980316.2014.933718" target="_blank">DOI:10.1080/15980316.2014.933718</a></div>
+        </div>
+        <!-- 14 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Photoluminescence studies of organic phosphor coated diffusing surface using blue inorganic light emitting diode as excitation source</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>IOP Journal of Optics</em> 15:025710 (2013). <a href="http://dx.doi.org/10.1088/2040-8978/15/2/025710" target="_blank">DOI:10.1088/2040-8978/15/2/025710</a></div>
+        </div>
+        <!-- 15 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Measurement of change in refractive index in polymeric flexible substrates using wide field interferometry and digital fringe analysis</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>Applied Optics</em> 51(35):8413-8422 (2012). <a href="http://dx.doi.org/10.1364/AO.51.008413" target="_blank">DOI:10.1364/AO.51.008413</a></div>
+        </div>
+        <!-- 16 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Generation of optical vortex arrays using single-element reversed-wavefront folding interferometer</div>
+          <div class="pub-meta">Brijesh Kumar Singh, <strong>Gyanendra Singh</strong>, P. Senthilkumaran, D. S. Mehta. <em>International Journal of Optics</em> (2012). <a href="http://dx.doi.org/10.1155/2012/689612" target="_blank">DOI:10.1155/2012/689612</a></div>
+        </div>
+        <!-- 17 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Investigations of a wedge-shaped nematic liquid crystal cell using Mach–Zehnder interferometer</div>
+          <div class="pub-meta"><strong>G. Singh</strong>, M. Inam, J. Prakash, A. M. Biradar, D. S. Mehta. <em>Journal of Modern Optics</em> 58(17):1560-1565 (2011). <a href="http://dx.doi.org/10.1080/09500340.2011.608911" target="_blank">DOI:10.1080/09500340.2011.608911</a></div>
+        </div>
+        <!-- 18: Two-dimensional cell parameters measurement -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Two-dimensional cell parameters measurement of nematic liquid crystal using optical interferometry and Fourier transform fringe analysis technique</div>
+          <div class="pub-meta">M. Inam, <strong>G. Singh</strong>, V. Srivastava, J. Prakash, T. Joshi, A. M. Biradar, D. S. Mehta. <em>Optics Communications</em> 284:5448-5452 (2011). <a href="http://dx.doi.org/10.1016/j.optcom.2011.08.003" target="_blank">DOI:10.1016/j.optcom.2011.08.003</a></div>
+        </div>
+        <!-- 19 -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Effect of gold nano-particles on switch-on voltage and relaxation frequency of nematic liquid crystal cell</div>
+          <div class="pub-meta">M. Inam, <strong>G. Singh</strong>, A. M. Biradar, D. S. Mehta. <em>AIP Advances</em> 1:042162 (2011). <a href="http://link.aip.org/link/doi/10.1063/1.3668125" target="_blank">DOI:10.1063/1.3668125</a></div>
+        </div>
+        <!-- 20 (IKS) -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Need for Redefining Teacher Education: Addressing the Impact of NEP 2020 and Disruptive Technologies</div>
+          <div class="pub-meta">Raj Singh, <strong>Gyanendra Singh</strong>, Sunil Kumar Tripathi. <em>Sanskritvidya</em> 34:340-347 (2024). ISSN 0975-8348</div>
+        </div>
+        <!-- 21 (IKS physical sciences) -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Indian Knowledge System of Physical Sciences: Space, Time, and Solar System</div>
+          <div class="pub-meta">Raj Singh, <strong>Gyanendra Singh</strong>. <em>Sanskritvidya</em> Special Issue 17, March 2025. E-ISSN 2582-5429</div>
+        </div>
+        <!-- 22 conference -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Navigating the Challenges: Implementing STEAM Education in Indian Universities</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong>, Raj Singh, Sunil Kumar Tripathi. National Conference NCT3-2024, SCERT Haryana, May 2024.</div>
+        </div>
+        <!-- 23 Integral refractive index imaging (conference) -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Integral refractive index imaging of flowing cell nuclei</div>
+          <div class="pub-meta">G. Dardikman, Y. Nygate, I. Barnea, N. Turko, <strong>Gyanendra Singh</strong>, B. Javidi, N.T. Shaked. OSA Imaging Congress 2018.</div>
+        </div>
+        <!-- 24 Single-exposure multiplexing -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Single-exposure multiplexing of phase and fluorescence in biological samples</div>
+          <div class="pub-meta">Y. N. Nygate, <strong>Gyanendra Singh</strong>, N. T. Shaked. SPIE BiOS (2018).</div>
+        </div>
+        <!-- 25 Polarization interferometric -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Polarization interferometric digital holographic microscope for quantitative phase imaging and coherent noise reduction</div>
+          <div class="pub-meta">Veena Singh, <strong>Gyanendra Singh</strong>, et al. <em>Proc. SPIE 10414</em> (2017).</div>
+        </div>
+        <!-- 26 phase-shifting structured illumination -->
+        <div class="list-group-item">
+          <div class="fw-semibold">A novel phase-shifting structured illumination microscopy</div>
+          <div class="pub-meta">Veena Singh, Vishesh Dubey, Azeem Ahmad, <strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>Proc. SPIE 9713</em> (2016).</div>
+        </div>
+        <!-- 27 white light phase-shifting -->
+        <div class="list-group-item">
+          <div class="fw-semibold">White light phase-shifting interferometry and color fringe analysis for the detection of contaminants in water</div>
+          <div class="pub-meta">Vishesh Dubey, Veena Singh, Azeem Ahmad, <strong>Gyanendra Singh</strong>, Dalip Singh Mehta. <em>Proc. SPIE 9718</em> (2016).</div>
+        </div>
+        <!-- 28 Effect of Birefringence (truncated but included) -->
+        <div class="list-group-item">
+          <div class="fw-semibold">Effect of Birefringence of Flexible Substrate on the Polarization State of Backlight Source for Photonic Devices</div>
+          <div class="pub-meta"><strong>Gyanendra Singh</strong> et al. (year unknown, from conference or journal).</div>
+        </div>
+      </div>
+      <p class="mt-3 text-muted small"><i class="bi bi-arrow-repeat"></i> Full list of 40+ publications – many available on <a href="#">Google Scholar</a>.</p>
+    </div>
+  </section>
+</div>
+
+<!-- footer -->
+<footer class="text-center py-4 mt-3">
+  <div class="container">
+    <p class="mb-0">© 2026 Dr. Gyanendra Singh – IUCTE, Banaras Hindu University. Built with Bootstrap.</p>
+    <p class="small text-muted mt-1">Last updated: February 2026</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS (optional for some interactions) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<!-- smooth scroll (simple) -->
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
